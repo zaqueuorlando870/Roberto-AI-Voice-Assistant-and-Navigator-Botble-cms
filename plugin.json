@@ -1,0 +1,11 @@
+{
+    "id": "botble/voice-search",
+    "name": "Voice Search",
+    "namespace": "Botble\\VoiceSearch\\",
+    "provider": "Botble\\VoiceSearch\\Providers\\VoiceSearchServiceProvider",
+    "author": "Zaqueu Orlando",
+    "url": "https://orlandowebdev.com",
+    "version": "1.0.1",
+    "description": "Add voice search functionality to your website",
+    "minimum_core_version": "7.4.0"
+}
