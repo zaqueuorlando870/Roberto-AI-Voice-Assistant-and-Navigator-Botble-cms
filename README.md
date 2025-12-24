@@ -4,6 +4,12 @@ This plugin adds a Voice Search button to your website, the same as the one you 
 
 ![Screenshot](./art/screenshot.png)
 
+![Screenshot](./art/mic.png)
+
+![Screenshot](./art/Open-speech.png)
+
+![Screenshot](./art/Response.png)
+
 ## Requirements
 
 -   Botble core 7.3.0 or higher.
